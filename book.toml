@@ -1,9 +1,11 @@
 [book]
-title = "Selected Works From the Trash Can"
-authors = ["泰山府在此", "大鲟鱼 (translator)"]
+authors = ["泰山府在此"]
 language = "en"
 multilingual = false
 src = "src"
 
 [build]
 build-dir = "book"
+
+[output.html]
+no-section-label = true
